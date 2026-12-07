@@ -18,7 +18,24 @@ FocusPlanner is a private, browser-first workspace for planning tasks, building 
 - Receive task reminders and Pomodoro notifications when your browser or mobile device supports them.
 
 ---
+## Screenshots
 
+### Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### Task Management
+![Task Management](screenshots/tasks.png)
+
+### Pomodoro Timer
+![Pomodoro Timer](screenshots/pomodoro.png)
+
+### Habits & Streaks
+![Habits and Streaks](screenshots/habits.png)
+
+### Daily Goal
+![Daily Goal](screenshots/daily-goal.png)
+
+---
 ## Run Locally
 
 ```bash
